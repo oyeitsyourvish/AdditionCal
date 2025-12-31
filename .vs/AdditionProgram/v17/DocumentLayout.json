@@ -1,12 +1,88 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "E:\\Vishal CSharp\\AdditionProgram\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|e:\\vishal csharp\\additionprogram\\additionprogram\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|solutionrelative:additionprogram\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|e:\\vishal csharp\\additionprogram\\additionprogram\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|solutionrelative:additionprogram\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|e:\\vishal csharp\\additionprogram\\additionprogram\\views\\addition\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|solutionrelative:additionprogram\\views\\addition\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|e:\\vishal csharp\\additionprogram\\additionprogram\\controllers\\additioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|solutionrelative:additionprogram\\controllers\\additioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "AdditionProgram\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "AdditionProgram\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABkAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-31T08:24:45.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "AdditionProgram\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "AdditionProgram\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T08:24:16.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Views\\Addition\\Index.cshtml",
+              "RelativeDocumentMoniker": "AdditionProgram\\Views\\Addition\\Index.cshtml",
+              "ToolTip": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Views\\Addition\\Index.cshtml",
+              "RelativeToolTip": "AdditionProgram\\Views\\Addition\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-31T08:15:11.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdditionController.cs",
+              "DocumentMoniker": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Controllers\\AdditionController.cs",
+              "RelativeDocumentMoniker": "AdditionProgram\\Controllers\\AdditionController.cs",
+              "ToolTip": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Controllers\\AdditionController.cs",
+              "RelativeToolTip": "AdditionProgram\\Controllers\\AdditionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T08:14:57.368Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

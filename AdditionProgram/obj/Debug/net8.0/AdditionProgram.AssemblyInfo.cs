@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AdditionProgram")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+75d5ac302e3f0e78963e4d2dd29ca51bd311b3c5")]
 [assembly: System.Reflection.AssemblyProductAttribute("AdditionProgram")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AdditionProgram")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
