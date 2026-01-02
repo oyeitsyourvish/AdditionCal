@@ -31,3 +31,4 @@ E:\Vishal CSharp\AdditionProgram\AdditionProgram\obj\Debug\net8.0\refint\Additio
 E:\Vishal CSharp\AdditionProgram\AdditionProgram\obj\Debug\net8.0\AdditionProgram.pdb
 E:\Vishal CSharp\AdditionProgram\AdditionProgram\obj\Debug\net8.0\AdditionProgram.genruntimeconfig.cache
 E:\Vishal CSharp\AdditionProgram\AdditionProgram\obj\Debug\net8.0\ref\AdditionProgram.dll
+E:\Vishal CSharp\AdditionProgram\AdditionProgram\obj\Debug\net8.0\AdditionProgram.sourcelink.json
