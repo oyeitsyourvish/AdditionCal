@@ -22,6 +22,6 @@ app.UseAuthorization();
 
 app.MapControllerRoute(
     name: "default",
-    pattern: "{controller=Guest}/{action=Home}/{id?}");
+    pattern: "{controller=ViewBag_ViewData_TempData}/{action=Index}/{id?}");
 
 app.Run();

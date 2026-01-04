@@ -1,0 +1,22 @@
+﻿
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+@* simple we directly display data *@
+<h2>@ViewBag.a</h2>
+<h2>@ViewData["b"]</h2>
+<h2>@TempData["c"]</h2>
+
+
+@* another way to print when we want increment or we want to run some logic  *@
+@{
+    int Viewbagg = ViewBag.a + 1; //we  dont need to typecast here it is implecitly
+    int Viewdataa = Convert.ToInt32(ViewData["b"].ToString()) + 1; // we need to type cast
+    int Tempdataa = Convert.ToInt32(TempData["c"].ToString()) + 1; // we need to type cast
+}
+<p>@Viewbagg</p>
+<p>@Viewdataa</p>
+<p>@Tempdataa</p>
+

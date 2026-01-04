@@ -3,28 +3,20 @@
   "WorkspaceRootPath": "E:\\Vishal CSharp\\AdditionProgram\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|e:\\vishal csharp\\additionprogram\\additionprogram\\controllers\\viewbag_viewdata_tempdatacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|solutionrelative:additionprogram\\controllers\\viewbag_viewdata_tempdatacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|e:\\vishal csharp\\additionprogram\\additionprogram\\views\\guest\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|solutionrelative:additionprogram\\views\\guest\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|e:\\vishal csharp\\additionprogram\\additionprogram\\views\\viewbag_viewdata_tempdata\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|solutionrelative:additionprogram\\views\\viewbag_viewdata_tempdata\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|e:\\vishal csharp\\additionprogram\\additionprogram\\views\\siwithmodel\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|solutionrelative:additionprogram\\views\\siwithmodel\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|e:\\vishal csharp\\additionprogram\\additionprogram\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|solutionrelative:additionprogram\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|e:\\vishal csharp\\additionprogram\\additionprogram\\controllers\\guestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|solutionrelative:additionprogram\\controllers\\guestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|e:\\vishal csharp\\additionprogram\\additionprogram\\views\\guest\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|solutionrelative:additionprogram\\views\\guest\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|e:\\vishal csharp\\additionprogram\\additionprogram\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{98EB8FC4-51DF-4B20-80AE-866610F30BF3}|AdditionProgram\\AdditionProgram.csproj|solutionrelative:additionprogram\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,7 +30,33 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Views\\ViewBag_ViewData_TempData\\Index.cshtml",
+              "RelativeDocumentMoniker": "AdditionProgram\\Views\\ViewBag_ViewData_TempData\\Index.cshtml",
+              "ToolTip": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Views\\ViewBag_ViewData_TempData\\Index.cshtml",
+              "RelativeToolTip": "AdditionProgram\\Views\\ViewBag_ViewData_TempData\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T09:11:28.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ViewBag_ViewData_TempDataController.cs",
+              "DocumentMoniker": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Controllers\\ViewBag_ViewData_TempDataController.cs",
+              "RelativeDocumentMoniker": "AdditionProgram\\Controllers\\ViewBag_ViewData_TempDataController.cs",
+              "ToolTip": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Controllers\\ViewBag_ViewData_TempDataController.cs",
+              "RelativeToolTip": "AdditionProgram\\Controllers\\ViewBag_ViewData_TempDataController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T09:07:53.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Index.cshtml",
               "DocumentMoniker": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Views\\SIWIthModel\\Index.cshtml",
               "RelativeDocumentMoniker": "AdditionProgram\\Views\\SIWIthModel\\Index.cshtml",
@@ -46,72 +64,19 @@
               "RelativeToolTip": "AdditionProgram\\Views\\SIWIthModel\\Index.cshtml",
               "ViewState": "AgIAABUAAAAAAAAAAAAAAB8AAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-03T03:42:21.345Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-03T03:42:21.345Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Home.cshtml",
               "DocumentMoniker": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Views\\Guest\\Home.cshtml",
               "RelativeDocumentMoniker": "AdditionProgram\\Views\\Guest\\Home.cshtml",
               "ToolTip": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Views\\Guest\\Home.cshtml",
               "RelativeToolTip": "AdditionProgram\\Views\\Guest\\Home.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-01-03T03:33:29.057Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Program.cs",
-              "DocumentMoniker": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Program.cs",
-              "RelativeDocumentMoniker": "AdditionProgram\\Program.cs",
-              "ToolTip": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Program.cs",
-              "RelativeToolTip": "AdditionProgram\\Program.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-03T03:20:02.017Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Contact.cshtml",
-              "DocumentMoniker": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Views\\Guest\\Contact.cshtml",
-              "RelativeDocumentMoniker": "AdditionProgram\\Views\\Guest\\Contact.cshtml",
-              "ToolTip": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Views\\Guest\\Contact.cshtml",
-              "RelativeToolTip": "AdditionProgram\\Views\\Guest\\Contact.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-03T03:18:36.385Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "GuestController.cs",
-              "DocumentMoniker": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Controllers\\GuestController.cs",
-              "RelativeDocumentMoniker": "AdditionProgram\\Controllers\\GuestController.cs",
-              "ToolTip": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Controllers\\GuestController.cs",
-              "RelativeToolTip": "AdditionProgram\\Controllers\\GuestController.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAA3wBYAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-03T03:08:16.911Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "AdditionProgram\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "E:\\Vishal CSharp\\AdditionProgram\\AdditionProgram\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "AdditionProgram\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAABsAAAAAAAAAAAAuwCQAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-31T08:24:45.823Z",
               "EditorCaption": ""
             }
           ]
